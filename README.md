@@ -7,6 +7,12 @@ the Indian freedom fighter **Bhagat Singh**, using only **free, no-signup APIs**
 > script, run it through a Python AI workflow, and squeeze the best visual and
 > audio results out of today's free AI models.
 
+## Demo
+
+![Demo of the generated video](assets/demo.gif)
+
+<sub>Animated preview (downscaled). Watch the full-quality vertical video at [`output/output.mp4`](output/output.mp4).</sub>
+
 ---
 
 ## What it does
